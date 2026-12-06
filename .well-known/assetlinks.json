@@ -1,0 +1,23 @@
+[{
+
+"relation": ["delegate_permission/co mmon.handle_all_urls"],
+
+"target": {
+
+"namespace": "android_app",
+
+"package_name": "com.vayura.vay
+
+ura64",
+
+'sha256_cert_fingerprints": ["1F:A
+
+E:5B:00:72:3C:5B:B1:99:C7:F5:3E:23:22:
+
+B6:DA:9A:CB:90:56:0F:A4:C2:E2:9B:2B:
+
+8C:0F:50:87:C9:23"]
+
+}
+
+}]
